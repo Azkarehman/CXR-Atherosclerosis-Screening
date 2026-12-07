@@ -1,0 +1,49 @@
+# Data files
+*.csv
+*.xlsx
+*.docx
+*.txt
+/data/
+
+# Model checkpoints
+*.pth
+*.pt
+*.tar
+*.h5
+*.ckpt
+/checkpoints/
+/models/
+wandb/
+
+# Images and outputs
+*.png
+*.jpg
+*.jpeg
+*.zip
+gradcam_outputs*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.log
+nohup.out
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
