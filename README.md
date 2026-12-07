@@ -4,7 +4,8 @@
 
 ### A Comparative Study of Foundation Models
 
-[![Journal](https://img.shields.io/badge/Published%20in-Journal%20of%20the%20American%20Heart%20Association-C8102E?style=for-the-badge)](https://www.ahajournals.org/journal/jaha)
+[![Journal](https://img.shields.io/badge/Published%20in-Journal%20of%20the%20American%20Heart%20Association-C8102E?style=for-the-badge)](https://www.ahajournals.org/doi/10.1161/JAHA.125.048485)
+[![Paper](https://img.shields.io/badge/Paper-DOI%3A10.1161%2FJAHA.125.048485-0072B2?style=for-the-badge)](https://doi.org/10.1161/JAHA.125.048485)
 [![Year](https://img.shields.io/badge/2026-15(17)%3Ae048485-555555?style=for-the-badge)](#-citation)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -23,25 +24,16 @@ Department of Biomedical Sciences, Seoul National University Graduate School, Se
 
 ---
 
-## 📢 News
-
-- **2026** — 🎉 Our paper has been **published in the *Journal of the American Heart Association (JAHA)***, 15(17):e048485.
-
----
-
 ## 🩺 Overview
 
 Chest X-rays are among the most common imaging exams performed, yet they are rarely used to assess cardiovascular risk. This repository contains the official code for **opportunistic screening of carotid atherosclerosis from routine chest radiographs** using foundation models.
 
 We benchmark **four foundation models** (Rad-DINO, DINOv2, OpenCLIP, CheXagent) under **three fine-tuning strategies** (linear probing, selective fine-tuning, LoRA), and derive a **Deep-Learning Chest X-ray Atherosclerosis Score (DL_CXAS)**. We then validate DL_CXAS against long-term **cardiovascular mortality** and check whether model explanations focus on clinically relevant anatomy.
 
-```
-Chest X-ray ──► Foundation model encoder ──► Classification head ──► DL_CXAS
-                (Rad-DINO / DINOv2 /          (linear probe /          │
-                 OpenCLIP / CheXagent)         selective FT / LoRA)    ├──► Carotid atherosclerosis (AUC)
-                                                                       ├──► CVD mortality (Cox model)
-                                                                       └──► Grad-CAM ↔ anatomy (CRI)
-```
+<p align="center">
+  <img src="assets/workflow.png" alt="Overall workflow for deriving DL_CXAS" width="100%">
+</p>
+<p align="center"><sub><b>Overall workflow.</b> (1) Fine-tune foundation models on labeled chest X-rays, (2) assess explainability with Grad-CAM and the Clinical Relevance Index, (3) select the clinically relevant model (Rad-DINO + LoRA), and (4) validate DL_CXAS against CVD mortality. Figure from <a href="https://doi.org/10.1161/JAHA.125.048485">Rehman et al., JAHA 2026</a> (CC BY-NC-ND 4.0).</sub></p>
 
 ---
 
@@ -194,7 +186,7 @@ This study was approved by the Institutional Review Board of Seoul National Univ
 
 If you find this work useful, please cite:
 
-> Rehman A\*, Kim J\*, Lee H, Chang J, Park SM. Opportunistic Screening of Carotid Atherosclerosis and Cardiovascular Mortality Risk Using Chest Radiographs: A Comparative Study of Foundation Models. *Journal of the American Heart Association*. 2026;15(17):e048485.
+> Rehman A\*, Kim J\*, Lee H, Chang J, Park SM. Opportunistic Screening of Carotid Atherosclerosis and Cardiovascular Mortality Risk Using Chest Radiographs: A Comparative Study of Foundation Models. *Journal of the American Heart Association*. 2026;15(17):e048485. [doi:10.1161/JAHA.125.048485](https://doi.org/10.1161/JAHA.125.048485)
 
 ```bibtex
 @article{rehman2026atherosclerosis,
@@ -204,7 +196,8 @@ If you find this work useful, please cite:
   volume  = {15},
   number  = {17},
   pages   = {e048485},
-  year    = {2026}
+  year    = {2026},
+  doi     = {10.1161/JAHA.125.048485}
 }
 ```
 
